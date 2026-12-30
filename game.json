@@ -1,0 +1,25 @@
+{
+  "repo": "BattlefieldHardlineiOS",
+  "revision": "fde86b2d8d684324821ef474c04006df497f11c9",
+  "title": "Battlefield Hardline",
+  "disc": "2",
+  "media": "6D5C564F",
+  "files": [
+    {
+      "path": "Default.xex",
+      "sha256": "1399f39c11974491a807bb185d875464ccf17383b593d1f0c3952aab6ba028d0"
+    },
+    {
+      "path": "BF.Splash.xex",
+      "sha256": "7ae0ec2c9f8bd17a6f70293a7902cac5563850b4da9c3a255982733e3fa88843"
+    },
+    {
+      "path": "BF.Main.xex",
+      "sha256": "f3ba690a7ea0709a644d024776a54fcfad203bc929706d93d6cbfbae88d335fa"
+    },
+    {
+      "path": "Engine.BuildInfo.xex",
+      "sha256": "5e0b5df90efff6f2e5982fbfe9648031c7c26ae84aabfa46d09e5b59280f5465"
+    }
+  ]
+}
